@@ -1,0 +1,19 @@
+create auth_backend
+open that auth_backend in vscode
+create virtual environment 
+activate virtual environment 
+install packages 
+    pip install pymongo flask flask_cors flask-bcrypt flask-jwt-extended python-dotenv 
+pip freeze > requirements.txt 
+
+create account int mongodb atlas 
+create the cluster by signing in into the atlas from chrome 
+create a user and give atlas admin access 
+create ip address as allow from anywhere but before that remove the old ip address 
+go to the home and click on connect there you will find the mongodb atlas connection url. 
+copy that and place in our project 
+create auth folder 
+    in that create routes.py and __init__.py 
+create app.py in our regular format means in auth_backend folder 
+create config.py 
+create .env and add the mongodb_url and jwt_secret keys 

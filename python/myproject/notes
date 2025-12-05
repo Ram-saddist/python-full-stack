@@ -1,0 +1,99 @@
+check your python and pip versions
+
+python --version  or python3 --version
+pip --version
+
+
+create a project folder 
+
+create a virtual environment 
+
+python -m venv environment_name 
+
+environment_name\Scripts\activate (windows)
+source environment_name/bin/activate (mac)
+
+
+pip install package_name 
+
+pip list 
+
+pip freeze > requirements.txt 
+
+
+pip install -r requirements.txt 
+
+deactivate 
+
+
+
+What is an API
+
+https://www.google.com/search?q=requested_data
+
+What are the operations we do using API's? or Whats are the types of 
+
+
+get         retrieve
+post        create
+put         update
+delete      delete 
+patch       creates if no data is there or updates if already data is exists 
+
+Where we are going to create these API's? 
+
+JSON syntax:
+
+{
+    "key":value,
+    "key":value,
+    . 
+    . 
+}
+
+
+
+How to access these in frontend ?
+fetch() or axios package 
+
+micro services vs macro services
+
+
+Macro service:- backend and frontend is going to be accessed or executed by using python flask with jinja.
+
+Micro service:- here both frontend and backend will be executed on separate servers. if anyone one crashes it wont reflect the other server 
+
+
+
+what are we going to do in backend?
+
+going to store data, 
+if it got any request from frontend then the backend will perform an action and gives the response from that action 
+how to access the request API 
+how to give the response JSON
+
+
+
+
+
+
+
+
+class will carry different different types of methods and functions 
+
+object 
+
+
+class A:
+    addition() subtraction() 
+
+we are going to import the classes 
+
+Inheritance:- 
+single 
+multiple inheritance 
+multilevel inheritance 
+hierarichal inheritance
+
+
+

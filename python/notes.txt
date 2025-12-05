@@ -1,0 +1,48 @@
+front end 
+
+
+
+
+website or applications 
+web and mobile based 
+
+
+full stack 
+
+frontend and backend 
+
+frontend 
+html                    skeleton 
+css                     look (UI)
+javascript              functionality 
+  typescript
+    angularjs and angular8 ts
+    reactjs
+    vuejs
+
+
+backend
+    server 
+        flask --- python based 
+    database 
+    sequel      mysql           tables  
+    nosequel    mongodb         collections 
+
+
+python is a programming language in which the code is executed by using interpreter. 
+We dont need any mediator like byte code in Java.  
+
+
+Is python synchronous or asynchronous??
+Python is synchronous. we are able to execute line 
+
+
+Storing data 
+
+int, float, str, bool, list, tuple, set, dict
+
+
+performing operations on that data 
+displaying the result print()
+
+
